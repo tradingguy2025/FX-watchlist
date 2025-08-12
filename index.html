@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forex Pair Selector</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Forex Pair Selector</h1>
+            <div class="header-info">
+                <div class="date-display" id="current-date"></div>
+                <div class="selection-summary" id="selection-status">0 selected</div>
+            </div>
+        </header>
+
+        <main>
+            <div class="controls">
+                <div class="view-toggle">
+                    <button id="show-all" class="view-btn active">All</button>
+                    <button id="show-long" class="view-btn">Long</button>
+                    <button id="show-short" class="view-btn">Short</button>
+                </div>
+                <div class="action-buttons">
+                    <button id="save-btn" class="btn-icon">
+                        <i class="fas fa-save"></i>
+                    </button>
+                    <button id="reset-btn" class="btn-icon">
+                        <i class="fas fa-redo"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="pairs-container">
+                <div class="pairs-grid" id="pairs-grid">
+                    <!-- Pairs will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <textarea id="trading-notes" placeholder="Trading notes..."></textarea>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
